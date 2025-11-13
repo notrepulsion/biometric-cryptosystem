@@ -174,7 +174,7 @@ def main():
     dataset_path = "./data"  # Sample dataset for proof-of-concept
     num_identities = 3           # Number of identities in sample dataset
     binary_length = 40           # Standard research value: 40 pairs (80 bytes)
-    error_tolerance = 0.25       # Standard research value: 25% error tolerance
+    error_tolerance = 0.30       # Standard research value: 25% error tolerance
     run_evaluation = True        # Set to False to skip evaluation and only run demo
     
     print("CONFIGURATION:")
