@@ -1,0 +1,50 @@
+{
+  "FAR": 0.0,
+  "FRR": 0.0,
+  "GAR": 1.0,
+  "binary_length": 40,
+  "confidence_intervals": {
+    "FAR_95CI": {
+      "lower": 0.0,
+      "upper": 0.3903430336530645
+    },
+    "FRR_95CI": {
+      "lower": 0.0,
+      "upper": 0.5615060804490177
+    },
+    "GAR_95CI": {
+      "lower": 0.43849391955098227,
+      "upper": 1.0
+    }
+  },
+  "dataset_path": "/Users/astrifer/Desktop/droid/Biometric Face Detection/data",
+  "enrolled_users": 3,
+  "error_tolerance": 0.3,
+  "genuine_attempts": 3,
+  "genuine_failures": [],
+  "genuine_successes": 3,
+  "impostor_attempts": 6,
+  "impostor_successes": 0,
+  "num_identities": 3,
+  "per_identity_results": {
+    "test_person_001": {
+      "attempts": 1,
+      "success_rate": 1.0,
+      "successes": 1
+    },
+    "test_person_002": {
+      "attempts": 1,
+      "success_rate": 1.0,
+      "successes": 1
+    },
+    "test_person_003": {
+      "attempts": 1,
+      "success_rate": 1.0,
+      "successes": 1
+    }
+  },
+  "security_breaches": [],
+  "standard_deviations": {
+    "GAR_std": 0.0
+  }
+}
